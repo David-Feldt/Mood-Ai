@@ -2,6 +2,8 @@
 
 Predicting daily mood from personal activity and habit data using machine learning.
 
+For the full writeup with methodology, analysis, and results, see **[Mood AI.pdf](Mood%20AI.pdf)**.
+
 ## Overview
 
 This project explores whether daily activities and habits can predict mood. Using self-tracked journal data (sleep, exercise, productivity, phone usage, etc.), it trains both linear regression and CNN models to predict mood scores.
@@ -18,6 +20,7 @@ Both approaches achieve an RMSE of ~1.2-1.3 on a mood scale, with R² around 0.6
 ## Repository Structure
 
 ```
+├── Mood AI.pdf          # Full project writeup
 ├── Mood AI.ipynb        # Main analysis notebook (data processing, models, visualizations)
 ├── Journals/            # Daily activity tracking data (Excel spreadsheets)
 ├── Final522.pdf         # Accompanying research paper
